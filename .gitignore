@@ -1,0 +1,11 @@
+firmware/src/build/
+firmware/src/sdkconfig
+firmware/src/sdkconfig.old
+firmware/src/dependencies.lock
+firmware/src/managed_components/
+firmware/wifi.env
+firmware/src/main/wifi_defaults.h
+host/.venv/
+__pycache__/
+*.pyc
+.DS_Store
